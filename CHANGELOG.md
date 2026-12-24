@@ -4,6 +4,66 @@ All notable changes to this project will be documented in this file.
 
 <!-- version list -->
 
+## v0.4.1 (2026-12-24)
+
+### Bug Fixes
+
+- **release**: Publish updated license metadata
+  ([`b0b0e35`](https://github.com/JSChronicles/emberpost/commit/b0b0e353f8dcd2fe493abecc20c09d3577fd4c20))
+
+### Chores
+
+- Ignore operating system metadata
+  ([`929b9e9`](https://github.com/JSChronicles/emberpost/commit/929b9e9e0e763978c9bd1995a64a2f0a4f87faa3))
+
+- Offer a choice of MIT or Apache-2.0 licensing
+  ([`89e68ac`](https://github.com/JSChronicles/emberpost/commit/89e68ace33dca83d66d8d1667d5ae9cc364540cf))
+
+- **github-actions**: Bump astral-sh/setup-uv
+  ([#113](https://github.com/JSChronicles/emberpost/pull/113),
+  [`c1a526b`](https://github.com/JSChronicles/emberpost/commit/c1a526b88353a6791110846e08904ba48767b458))
+
+- **github-actions**: Bump github/codeql-action
+  ([#116](https://github.com/JSChronicles/emberpost/pull/116),
+  [`f30eb59`](https://github.com/JSChronicles/emberpost/commit/f30eb59281cfa64ea14d62e1654abb48ad67b65a))
+
+- **github-actions**: Bump github/codeql-action
+  ([#110](https://github.com/JSChronicles/emberpost/pull/110),
+  [`b110836`](https://github.com/JSChronicles/emberpost/commit/b1108361fbf27aa3f7dd8c41bf986adb7a8f92cd))
+
+- **github-actions**: Bump the github-actions group with 3 updates
+  ([#108](https://github.com/JSChronicles/emberpost/pull/108),
+  [`4590711`](https://github.com/JSChronicles/emberpost/commit/459071192f9e168a9e069d79427fb3cfc945a603))
+
+- **pre-commit**: Bump https://github.com/astral-sh/uv-pre-commit
+  ([#114](https://github.com/JSChronicles/emberpost/pull/114),
+  [`4ed385e`](https://github.com/JSChronicles/emberpost/commit/4ed385e8eb40235fabe7d7d8feb72b4f0a01451e))
+
+- **pre-commit**: Bump https://github.com/astral-sh/uv-pre-commit
+  ([#111](https://github.com/JSChronicles/emberpost/pull/111),
+  [`0ae1d96`](https://github.com/JSChronicles/emberpost/commit/0ae1d96285b0a014e75f3e14de770f42dc6e1c0a))
+
+- **pre-commit**: Bump the pre-commit group with 2 updates
+  ([#117](https://github.com/JSChronicles/emberpost/pull/117),
+  [`8093032`](https://github.com/JSChronicles/emberpost/commit/809303282d1147693f0d00969e5f06fe4a665d8e))
+
+- **uv**: Bump the uv-dependencies group across 1 directory with 5 updates
+  ([`4f6b596`](https://github.com/JSChronicles/emberpost/commit/4f6b596b6d64685dbbbcf75699a9cc19e67368f1))
+
+- **uv**: Bump the uv-dependencies group across 1 directory with 5 updates
+  ([#109](https://github.com/JSChronicles/emberpost/pull/109),
+  [`f58aaaa`](https://github.com/JSChronicles/emberpost/commit/f58aaaa824461eb83be81a829bf6d89d94012d13))
+
+- **uv**: Bump ty from 0.0.104 to 0.0.105 in the uv-dependencies group
+  ([#106](https://github.com/JSChronicles/emberpost/pull/106),
+  [`683d91f`](https://github.com/JSChronicles/emberpost/commit/683d91fd76a9d4f45eda72adde98c411477b2d0e))
+
+### Continuous Integration
+
+- Use downstream-release-sync v0.1.4 to notify setup-emberpost
+  ([`64c8c99`](https://github.com/JSChronicles/emberpost/commit/64c8c99ba4519e97a7b7b8a85a7f1f21714efc93))
+
+
 ## v0.4.0 (2026-11-24)
 
 ### Chores
