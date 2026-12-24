@@ -27,7 +27,7 @@ jobs:
           persist-credentials: false
 
       - name: Downstream Release Sync
-        uses: JSChronicles/downstream-release-sync@v0.2.0
+        uses: JSChronicles/downstream-release-sync@v0.3.0
         with:
           client-id: ${{ secrets.DOWNSTREAM_BOT_CLIENT_ID }}
           private-key: ${{ secrets.DOWNSTREAM_BOT_PRIVATE_KEY }}

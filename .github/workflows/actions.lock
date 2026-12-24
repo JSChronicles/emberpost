@@ -11,7 +11,7 @@ workflows:
         - 'dependabot/fetch-metadata@v3.1.0'
     '.github/workflows/downstream-release-sync.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'jschronicles/downstream-release-sync@v0.2.0'
+        - 'jschronicles/downstream-release-sync@v0.3.0'
     '.github/workflows/notify-pr-ready.yaml':
         - 'actions/github-script@v9.0.0'
     '.github/workflows/notify-stale-prs.yaml':
@@ -81,9 +81,9 @@ dependencies:
         commit: 'sha1-536ab0cf61cdc964bbc218ac93b5274e7c297b2c'
         owner_id: 9919
         repo_id: 259445878
-    'jschronicles/downstream-release-sync@v0.2.0':
-        ref: 'v0.2.0'
-        commit: 'sha1-226656d32bc7cca857d1e02ec7a10477175e84cd'
+    'jschronicles/downstream-release-sync@v0.3.0':
+        ref: 'v0.3.0'
+        commit: 'sha1-c67a41d6104f7e9ccaa778a4096b3d5ee8d97063'
         owner_id: 135760373
         repo_id: 1509478334
         uses:
