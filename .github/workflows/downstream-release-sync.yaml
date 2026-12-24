@@ -4,11 +4,11 @@ on:
   workflow_call:
     inputs:
       release_sha:
-        description: Commit SHA for the published Emberpost release
+        description: Commit SHA for the published release
         required: true
         type: string
       tag:
-        description: Published Emberpost tag, such as v0.3.0
+        description: Published release tag, such as v1.2.3
         required: true
         type: string
 
@@ -16,7 +16,7 @@ permissions:
   contents: read
 
 jobs:
-  dispatch-setup-emberpost:
+  sync:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
