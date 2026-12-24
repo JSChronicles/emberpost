@@ -8,7 +8,7 @@ on:
         required: true
         type: string
       tag:
-        description: Published Emberpost tag, such as v0.3.0
+        description: Published tag, such as v0.3.0
         required: true
         type: string
 
