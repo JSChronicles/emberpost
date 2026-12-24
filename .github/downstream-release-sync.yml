@@ -1,3 +1,13 @@
+variables:
+  python_version:
+    file: pyproject.toml
+    pattern: '^requires-python\s*=\s*">=(\d+\.\d+),'
+
 targets:
   - repo: JSChronicles/setup-emberpost
     event: emberpost_released
+    payload:
+      tag: '{{tag}}'
+      version: '{{version}}'
+      release_sha: '{{release_sha}}'
+      python_version: '{{python_version}}'

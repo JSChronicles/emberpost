@@ -1,4 +1,4 @@
-name: Update downstream repositories
+name: Downstream Release Sync
 
 on:
   workflow_call:
@@ -26,8 +26,8 @@ jobs:
           ref: ${{ inputs.release_sha }}
           persist-credentials: false
 
-      - name: Update downstream repositories
-        uses: JSChronicles/downstream-release-sync@v0.1.4
+      - name: Downstream Release Sync
+        uses: JSChronicles/downstream-release-sync@v0.2.0
         with:
           client-id: ${{ secrets.DOWNSTREAM_BOT_CLIENT_ID }}
           private-key: ${{ secrets.DOWNSTREAM_BOT_PRIVATE_KEY }}

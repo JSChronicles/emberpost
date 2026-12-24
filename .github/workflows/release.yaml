@@ -91,7 +91,7 @@ jobs:
     with:
       tag: ${{ needs.tag-release.outputs.tag }}
 
-  update-downstreams:
+  downstream-release-sync:
     needs:
       - tag-release
       - publish
@@ -101,7 +101,7 @@ jobs:
       needs.publish.result == 'success'
     permissions:
       contents: read
-    uses: ./.github/workflows/update-downstreams.yaml
+    uses: ./.github/workflows/downstream-release-sync.yaml
     with:
       release_sha: ${{ needs.tag-release.outputs.sha }}
       tag: ${{ needs.tag-release.outputs.tag }}
