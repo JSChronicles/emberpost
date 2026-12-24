@@ -1,0 +1,3 @@
+targets:
+  - repo: JSChronicles/setup-emberpost
+    event: emberpost_released

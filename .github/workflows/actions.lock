@@ -30,7 +30,8 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'astral-sh/ruff-action@v4.1.0'
     '.github/workflows/update-downstreams.yaml':
-        - 'actions/create-github-app-token@v3.4.0'
+        - 'actions/checkout@v7.0.1'
+        - 'jschronicles/downstream-release-sync@v0.1.4'
     '.github/workflows/yaml-validation.yaml':
         - 'actions/checkout@v7.0.1'
         - 'astral-sh/setup-uv@v10.4.2'
@@ -50,6 +51,11 @@ dependencies:
         commit: 'sha1-3a2844b7e9c422d3c10d287c895573f7108da1b3'
         owner_id: 44036562
         repo_id: 205262760
+    'actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce':
+        ref: 'v7.2.0'
+        commit: 'sha1-8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce'
+        owner_id: 44036562
+        repo_id: 189476904
     'actions/stale@v11.0.0':
         ref: 'v11.0.0'
         commit: 'sha1-4391f3da665fdf50b6810c1a66712fb9ba21aa93'
@@ -75,3 +81,10 @@ dependencies:
         commit: 'sha1-536ab0cf61cdc964bbc218ac93b5274e7c297b2c'
         owner_id: 9919
         repo_id: 259445878
+    'jschronicles/downstream-release-sync@v0.1.4':
+        ref: 'v0.1.4'
+        commit: 'sha1-88c6200cddae8d9edb1e75ef503e29d1f3f9094b'
+        owner_id: 135760373
+        repo_id: 1509478334
+        uses:
+            - 'actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce'
